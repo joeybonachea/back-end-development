@@ -1,0 +1,14 @@
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Lecture1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Lecture1.AssemblyInfoInputs.cache
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Lecture1.AssemblyInfo.cs
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Lecture1.csproj.CoreCompileInputs.cache
+C:\Users\josep\Web Development\back-end-development\week 4\bin\Debug\net8.0\Week4Lecture1.exe
+C:\Users\josep\Web Development\back-end-development\week 4\bin\Debug\net8.0\Week4Lecture1.deps.json
+C:\Users\josep\Web Development\back-end-development\week 4\bin\Debug\net8.0\Week4Lecture1.runtimeconfig.json
+C:\Users\josep\Web Development\back-end-development\week 4\bin\Debug\net8.0\Week4Lecture1.dll
+C:\Users\josep\Web Development\back-end-development\week 4\bin\Debug\net8.0\Week4Lecture1.pdb
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Week4Lecture1.dll
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\refint\Week4Lecture1.dll
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Week4Lecture1.pdb
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\Lecture1.genruntimeconfig.cache
+C:\Users\josep\Web Development\back-end-development\week 4\obj\Debug\net8.0\ref\Week4Lecture1.dll

@@ -1,0 +1,14 @@
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.AssemblyInfoInputs.cache
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.AssemblyInfo.cs
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.csproj.CoreCompileInputs.cache
+C:\Users\josep\Web Development\back-end-development\bin\Debug\net10.0\josep.exe
+C:\Users\josep\Web Development\back-end-development\bin\Debug\net10.0\josep.deps.json
+C:\Users\josep\Web Development\back-end-development\bin\Debug\net10.0\josep.runtimeconfig.json
+C:\Users\josep\Web Development\back-end-development\bin\Debug\net10.0\josep.dll
+C:\Users\josep\Web Development\back-end-development\bin\Debug\net10.0\josep.pdb
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.dll
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\refint\josep.dll
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.pdb
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\josep.genruntimeconfig.cache
+C:\Users\josep\Web Development\back-end-development\obj\Debug\net10.0\ref\josep.dll

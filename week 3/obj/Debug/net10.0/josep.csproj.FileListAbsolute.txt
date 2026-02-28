@@ -1,0 +1,4 @@
+C:\Users\josep\Web Development\back-end-development\week 3\obj\Debug\net10.0\josep.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josep\Web Development\back-end-development\week 3\obj\Debug\net10.0\josep.AssemblyInfoInputs.cache
+C:\Users\josep\Web Development\back-end-development\week 3\obj\Debug\net10.0\josep.AssemblyInfo.cs
+C:\Users\josep\Web Development\back-end-development\week 3\obj\Debug\net10.0\josep.csproj.CoreCompileInputs.cache
